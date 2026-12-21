@@ -1,0 +1,77 @@
+# Frozen parameters of the GreenEco analysis.
+#
+# This file is the human-readable mirror of `src/greeneco/parameters.py`.
+# `tests/test_parameters.py` checks that the two agree, so the file cannot
+# drift away from the code.
+#
+# Values marked [frozen] are inputs of the published results and must not be
+# changed without re-running the whole pipeline.
+
+grid:
+  width: 362880                  # [frozen] 360 degrees
+  height: 141120                 # [frozen] 80 degrees north to 60 degrees south
+  cell_degrees: 0.0009920634920634921   # [frozen] 1/1008 degree
+  origin_lon: -180.00049603174603173    # [frozen] upper-left corner
+  origin_lat: 80.00049603174603173      # [frozen] upper-left corner
+  registration: centre            # [frozen] first cell centre at lon -180, lat 80
+
+ellipsoid:
+  semi_major_m: 6378137.0        # [frozen] WGS84
+  flattening: 0.0033528106647474805   # [frozen] 1/298.257223563
+  earth_radius_km: 6371.0088     # [frozen] radius used for the great-circle distances
+
+energy:
+  # E_PV [kWh/yr] = PVOUT [kWh/kWp/day] * 365 * D_PV / 1000 * area[m^2]
+  # E_W  [kWh/yr] = CF [1]          * 8760 * D_W  / 1000 * area[m^2]
+  pv_capacity_density_mwp_per_km2: 5.0     # [frozen] D_PV
+  wind_capacity_density_mw_per_km2: 1.5    # [frozen] D_W
+  pv_k: 1.825                    # [frozen] 365 * 5 / 1000
+  wind_k: 13.14                  # [frozen] 8760 * 1.5 / 1000
+  pv_min_pvout: 2.0              # [frozen] kWh/kWp/day
+  wind_min_cf: 0.15              # [frozen]
+  slope_max_pv_deg: 5.0          # [frozen]
+  slope_max_wind_deg: 15.0       # [frozen]
+
+protection:
+  pa_buffer_pixels: 10           # [frozen] disk radius added to all protected areas
+  core_iucn_categories: [Ia, Ib, II, III, IV]
+  eco_valid_min_share: 0.5       # [frozen]
+  red_line_min_share: 0.5        # [frozen]
+
+ecology_quantiles:
+  carbon:                        # [frozen] global quantiles of the carbon index I_C
+    67: 0.22940715000000006
+    70: 0.24036865000000002
+    80: 0.28741015000000003
+    90: 0.37578965000000003
+  biodiv:                        # [frozen] global quantiles of the biodiversity index I_B
+    67: 0.10422605000000003
+    70: 0.11269055000000001
+    80: 0.18195535000000002
+    90: 0.28682055000000006
+
+scenarios:
+  BASE:            {label: S1,               description: technical and strict land baseline}
+  P70:             {label: P70 + core PA,   ecology_cutoff: 70, pa: core}
+  P80:             {label: S2,               ecology_cutoff: 80, pa: core}
+  P90:             {label: P90 + core PA,   ecology_cutoff: 90, pa: core}
+  S3_P67_PABUF:    {label: S3,               ecology_cutoff: 67, pa: all_buffered}
+  PA_CORE_ONLY:    {label: core PA,         pa: core}
+  PA_ALL_ONLY:     {label: all PA,          pa: all}
+
+relocation:
+  radii_km: [1, 5, 10, 20, 50, 100]   # [frozen]
+  energy_keep: 0.80                    # [frozen] sink must retain 80 % of the source energy
+  greedy_k_floor: 30                   # [frozen] legacy greedy pool size (comparison only)
+  tie_margin_km: 0.000002              # [frozen]
+  distance_decimals: 6                 # [frozen]
+
+null_models:
+  replicates: 99                       # [frozen] N1/N2 per model
+  replicates_china_india: 19           # [frozen]
+  cluster_linkage_km: 2.0              # [frozen]
+  cluster_max_tries: 50                # [frozen]
+
+selectivity:
+  block_pixels: 256                    # [frozen] spatial block of the null model
+  draws: 200                           # [frozen] country-stratified permutations

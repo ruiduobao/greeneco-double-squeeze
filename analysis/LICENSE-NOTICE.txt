@@ -1,0 +1,28 @@
+CODE AND DATA LICENSE STATUS
+
+This package is a code and documentation release prepared for review. No
+repository-wide software license is assigned by it, and nothing here implies
+that permission has been obtained from every contributor. The copyright holder
+must choose and approve an explicit software license before presenting the
+package as open-source software. Visibility on GitHub alone does not grant
+reuse rights.
+
+The small result tables under data/reference/results are research outputs of
+the project. Their redistribution license has not been independently
+established; they are provided for local review with provenance hashes, and
+their rights must be confirmed before public release.
+
+No third-party raw geospatial raster or vector data is included. Third-party
+inputs remain governed by their original terms:
+
+  * Protected Planet / WDPA and the national protected-area layers require
+    particular attention to their current terms.
+  * Natural Earth describes its data as public domain; that is not a license
+    grant for other data.
+  * The licence of the AOH species layers and the exact version of the
+    facility source must be checked against the original downloads.
+  * SoilGrids, ESA CCI Biomass, Global Solar Atlas, Global Wind Atlas and
+    NASADEM keep their own terms.
+
+Dependency software retains its own licenses. This package does not assign a
+new license to the scientific code or to the derived tables.

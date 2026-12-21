@@ -1,0 +1,3 @@
+# Keep the archived bytes on all platforms for SHA256SUMS.
+* -text
+*.parquet binary

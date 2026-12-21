@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "greeneco"
+version = "3.0.0"
+description = "National wind and solar potential and local alternative sites under tighter ecological protection"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "No license has been assigned; see LICENSE-NOTICE.txt" }
+dependencies = [
+    "numpy>=1.26",
+    "scipy>=1.11",
+    "pandas>=2.0",
+]
+
+[project.optional-dependencies]
+flow = ["ortools>=9.5,<10"]
+geo = ["pyproj>=3.6", "shapely>=2.0", "rasterio>=1.3", "pyogrio>=0.7"]
+full = ["ortools>=9.5,<10", "pyproj>=3.6", "shapely>=2.0", "rasterio>=1.3",
+        "pyogrio>=0.7", "pyyaml>=6.0", "matplotlib>=3.7"]
+dev = ["pytest>=7.4"]
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

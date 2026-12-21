@@ -1,0 +1,240 @@
+code,iso3,name
+1,IDN,Indonesia
+2,MYS,Malaysia
+3,CHL,Chile
+4,BOL,Bolivia
+5,PER,Peru
+6,ARG,Argentina
+7,CYP,Cyprus
+8,IND,India
+9,CHN,China
+10,ISR,Israel
+11,PSE,Palestine
+12,LBN,Lebanon
+13,ETH,Ethiopia
+14,SSD,S. Sudan
+15,SOM,Somalia
+16,KEN,Kenya
+17,MWI,Malawi
+18,TZA,Tanzania
+19,SYR,Syria
+20,SUR,Suriname
+21,GUY,Guyana
+22,KOR,South Korea
+23,PRK,North Korea
+24,MAR,Morocco
+25,ESH,W. Sahara
+26,CRI,Costa Rica
+27,NIC,Nicaragua
+28,COG,Congo
+29,COD,Dem. Rep. Congo
+30,BTN,Bhutan
+31,UKR,Ukraine
+32,BLR,Belarus
+33,NAM,Namibia
+34,ZAF,South Africa
+35,MAF,St-Martin
+36,SXM,Sint Maarten
+37,OMN,Oman
+38,UZB,Uzbekistan
+39,KAZ,Kazakhstan
+40,TJK,Tajikistan
+41,LTU,Lithuania
+42,BRA,Brazil
+43,URY,Uruguay
+44,MNG,Mongolia
+45,RUS,Russia
+46,CZE,Czechia
+47,DEU,Germany
+48,EST,Estonia
+49,LVA,Latvia
+50,SWE,Sweden
+51,FIN,Finland
+52,VNM,Vietnam
+53,KHM,Cambodia
+54,LUX,Luxembourg
+55,ARE,United Arab Emirates
+56,BEL,Belgium
+57,GEO,Georgia
+58,MKD,North Macedonia
+59,ALB,Albania
+60,AZE,Azerbaijan
+61,TUR,Turkey
+62,ESP,Spain
+63,LAO,Laos
+64,KGZ,Kyrgyzstan
+65,ARM,Armenia
+66,DNK,Denmark
+67,LBY,Libya
+68,TUN,Tunisia
+69,ROU,Romania
+70,HUN,Hungary
+71,SVK,Slovakia
+72,POL,Poland
+73,IRL,Ireland
+74,GBR,United Kingdom
+75,GRC,Greece
+76,ZMB,Zambia
+77,SLE,Sierra Leone
+78,GIN,Guinea
+79,LBR,Liberia
+80,CAF,Central African Rep.
+81,SDN,Sudan
+82,DJI,Djibouti
+83,ERI,Eritrea
+84,AUT,Austria
+85,IRQ,Iraq
+86,ITA,Italy
+87,CHE,Switzerland
+88,IRN,Iran
+89,NLD,Netherlands
+90,LIE,Liechtenstein
+91,CIV,Côte d'Ivoire
+92,SRB,Serbia
+93,MLI,Mali
+94,SEN,Senegal
+95,NGA,Nigeria
+96,BEN,Benin
+97,AGO,Angola
+98,HRV,Croatia
+99,SVN,Slovenia
+100,QAT,Qatar
+101,SAU,Saudi Arabia
+102,BWA,Botswana
+103,ZWE,Zimbabwe
+104,PAK,Pakistan
+105,BGR,Bulgaria
+106,THA,Thailand
+107,SMR,San Marino
+108,HTI,Haiti
+109,DOM,Dominican Rep.
+110,TCD,Chad
+111,KWT,Kuwait
+112,SLV,El Salvador
+113,GTM,Guatemala
+114,TLS,Timor-Leste
+115,BRN,Brunei
+116,MCO,Monaco
+117,DZA,Algeria
+118,MOZ,Mozambique
+119,SWZ,eSwatini
+120,BDI,Burundi
+121,RWA,Rwanda
+122,MMR,Myanmar
+123,BGD,Bangladesh
+124,AND,Andorra
+125,AFG,Afghanistan
+126,MNE,Montenegro
+127,BIH,Bosnia and Herz.
+128,UGA,Uganda
+129,CUB,Cuba
+130,HND,Honduras
+131,ECU,Ecuador
+132,COL,Colombia
+133,PRY,Paraguay
+134,PRT,Portugal
+135,MDA,Moldova
+136,TKM,Turkmenistan
+137,JOR,Jordan
+138,NPL,Nepal
+139,LSO,Lesotho
+140,CMR,Cameroon
+141,GAB,Gabon
+142,NER,Niger
+143,BFA,Burkina Faso
+144,TGO,Togo
+145,GHA,Ghana
+146,GNB,Guinea-Bissau
+147,GIB,Gibraltar
+148,USA,United States of America
+149,CAN,Canada
+150,MEX,Mexico
+151,BLZ,Belize
+152,PAN,Panama
+153,VEN,Venezuela
+154,PNG,Papua New Guinea
+155,EGY,Egypt
+156,YEM,Yemen
+157,MRT,Mauritania
+158,GNQ,Eq. Guinea
+159,GMB,Gambia
+160,HKG,Hong Kong
+161,VAT,Vatican
+162,AUS,Australia
+163,GRL,Greenland
+164,FJI,Fiji
+165,NZL,New Zealand
+166,NCL,New Caledonia
+167,MDG,Madagascar
+168,PHL,Philippines
+169,LKA,Sri Lanka
+170,CUW,Curaçao
+171,ABW,Aruba
+172,BHS,Bahamas
+173,TCA,Turks and Caicos Is.
+174,TWN,Taiwan
+175,JPN,Japan
+176,SPM,St. Pierre and Miquelon
+177,ISL,Iceland
+178,PCN,Pitcairn Is.
+179,PYF,Fr. Polynesia
+180,ATF,Fr. S. Antarctic Lands
+181,SYC,Seychelles
+182,KIR,Kiribati
+183,MHL,Marshall Is.
+184,TTO,Trinidad and Tobago
+185,GRD,Grenada
+186,VCT,St. Vin. and Gren.
+187,BRB,Barbados
+188,LCA,Saint Lucia
+189,DMA,Dominica
+190,UMI,U.S. Minor Outlying Is.
+191,MSR,Montserrat
+192,ATG,Antigua and Barb.
+193,KNA,St. Kitts and Nevis
+194,VIR,U.S. Virgin Is.
+195,BLM,St-Barthélemy
+196,PRI,Puerto Rico
+197,AIA,Anguilla
+198,VGB,British Virgin Is.
+199,JAM,Jamaica
+200,CYM,Cayman Is.
+201,BMU,Bermuda
+202,HMD,Heard I. and McDonald Is.
+203,SHN,Saint Helena
+204,MUS,Mauritius
+205,COM,Comoros
+206,STP,São Tomé and Principe
+207,CPV,Cabo Verde
+208,MLT,Malta
+209,JEY,Jersey
+210,GGY,Guernsey
+211,IMN,Isle of Man
+212,ALA,Åland
+213,FRO,Faeroe Is.
+214,IOT,Br. Indian Ocean Ter.
+215,SGP,Singapore
+216,NFK,Norfolk Island
+217,COK,Cook Is.
+218,TON,Tonga
+219,WLF,Wallis and Futuna Is.
+220,WSM,Samoa
+221,SLB,Solomon Is.
+222,TUV,Tuvalu
+223,MDV,Maldives
+224,NRU,Nauru
+225,FSM,Micronesia
+226,SGS,S. Geo. and the Is.
+227,FLK,Falkland Is.
+228,VUT,Vanuatu
+229,NIU,Niue
+230,ASM,American Samoa
+231,PLW,Palau
+232,GUM,Guam
+233,MNP,N. Mariana Is.
+234,BHR,Bahrain
+235,MAC,Macao
+236,-99,Ashmore and Cartier Is.
+237,FRA,France
+238,NOR,Norway
+239,XKX,Kosovo

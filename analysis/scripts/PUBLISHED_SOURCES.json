@@ -1,0 +1,242 @@
+{
+  "description": "Published copies of the frozen sources with machine-specific paths replaced by logical configuration keys.",
+  "generator": "tools/build_publishable_sources.py",
+  "path_keys": [
+    "aoh_copy",
+    "layer_b_data",
+    "layer_c_data",
+    "project_root",
+    "repair_workspace",
+    "restructure_root",
+    "truth_dir",
+    "workspace"
+  ],
+  "n_files": 32,
+  "files": [
+    {
+      "source": "stage1_frozen/s1_core.py",
+      "destination": "stage1_frozen/s1_core.py",
+      "source_sha256": "692936927d212e50d77686743982e241cd16d1eca56d07c66835964bd42da23f",
+      "published_sha256": "8f0c2bdd07561bbcbe8c94bf259d7fe71d07a0a9fc138d2577bc25931284e7ab",
+      "substitutions": 0
+    },
+    {
+      "source": "stage1_frozen/s1_flow.py",
+      "destination": "stage1_frozen/s1_flow.py",
+      "source_sha256": "55d64005717af33d5b537d97cd15e8ad80052a02ebde5dc7097ea768177c4894",
+      "published_sha256": "d480c4d1e0f8c3118f6aea9866b390002479b7dbf64a81b4b57cd47a57219b02",
+      "substitutions": 0
+    },
+    {
+      "source": "stage1_frozen/s1_build_pa_new.py",
+      "destination": "stage1_frozen/s1_build_pa_new.py",
+      "source_sha256": "b0dcbe743ad808a39076288772831208dfc5be0ec41e5ba964288c9573823481",
+      "published_sha256": "db48150f2cdaf4568314ee03a5a1629474ea057c78dc7e04a27bad3a7c2e49a5",
+      "substitutions": 0
+    },
+    {
+      "source": "stage1_frozen/s1_global_pass.py",
+      "destination": "stage1_frozen/s1_global_pass.py",
+      "source_sha256": "a87614127d1d48e70d0b6c74c1fe8fdc0490e98e93492f024c88f483cdac93a7",
+      "published_sha256": "5b8d86f3001aca92a604c34dc94058f094a47e10a55bbccdccf487fe577b1adb",
+      "substitutions": 4
+    },
+    {
+      "source": "stage1_frozen/s1_sources_global.py",
+      "destination": "stage1_frozen/s1_sources_global.py",
+      "source_sha256": "39ef65996b98dbd7770491be90722432bc161405cac4d734668e97a6fc2e1632",
+      "published_sha256": "fa15714f045632ed229269f2e89004bedf1ce5c4ac5e4ee3325a2f91e66075aa",
+      "substitutions": 1
+    },
+    {
+      "source": "stage1_frozen/s1_match_global.py",
+      "destination": "stage1_frozen/s1_match_global.py",
+      "source_sha256": "67222eda6986da969a4f4bb132b6c4c766316b4bf619f1ab15512e943e59c222",
+      "published_sha256": "c6d98b89773e4b1ffefb2714b5f741ced5db21b633d2387fdf686e743a9b90b7",
+      "substitutions": 0
+    },
+    {
+      "source": "stage1_frozen/s1_nulls.py",
+      "destination": "stage1_frozen/s1_nulls.py",
+      "source_sha256": "a835175ccb0c2bc7d35f46bb3b8e94d39447348640b4577ec75abd652ce136ec",
+      "published_sha256": "d529482bf7ac467cbf15abc6ed27295458f26cc07bf35d4feccbcd9b18f30e1d",
+      "substitutions": 0
+    },
+    {
+      "source": "stage1_frozen/s1_selectivity_pass.py",
+      "destination": "stage1_frozen/s1_selectivity_pass.py",
+      "source_sha256": "a79c639d48c92cf32f80c431d7b92f7af1524c000e594d9ac206d6acd972a89f",
+      "published_sha256": "b431d89063b2d0853018b535c59adc87d644f9d004d60733408e685f2e8f79ee",
+      "substitutions": 1
+    },
+    {
+      "source": "stage1_frozen/s1_selectivity_tests.py",
+      "destination": "stage1_frozen/s1_selectivity_tests.py",
+      "source_sha256": "da2f30027920647ff207bd19d1bd28d45367d3416c83c5aff4d2c70efbc91162",
+      "published_sha256": "05f172fdd23f8be764e97acbce54f9b3197a93ae212a5618607f8df3dd041fe5",
+      "substitutions": 1
+    },
+    {
+      "source": "stage1_frozen/s1_table1_new.py",
+      "destination": "stage1_frozen/s1_table1_new.py",
+      "source_sha256": "76a0bbfab405bce7c047b23bd85acd39126f1a1776e1398e46bf05ee58c238c6",
+      "published_sha256": "40da5f4e8e9648c64c2eb5e8727be1c1e6927d9753d4d1fa2daa50eaac715643",
+      "substitutions": 1
+    },
+    {
+      "source": "stage1_frozen/s1_country_bbox.py",
+      "destination": "stage1_frozen/s1_country_bbox.py",
+      "source_sha256": "a9618a3caf95fef5eec53eaf25eec0138f72b2950d5c223749008151c1f0e9a7",
+      "published_sha256": "f0cc2d5f115492cc1f6eee0e07cc1c4e2f3ea50e4d075c01f13e17851c3caa92",
+      "substitutions": 1
+    },
+    {
+      "source": "stage1_frozen/s1_assemble.py",
+      "destination": "stage1_frozen/s1_assemble.py",
+      "source_sha256": "fd8e39ae3f4bb3bba036baabaa0c0c6bc2b60eb62a2c64ae0bdfcf9e730a4d22",
+      "published_sha256": "53eb97507cfba312be7fbb6d8f93de5ab980e54b3ffaad2ff95890ba2b4229d1",
+      "substitutions": 0
+    },
+    {
+      "source": "stage1_frozen/s1_export_truth_and_caches.py",
+      "destination": "stage1_frozen/s1_export_truth_and_caches.py",
+      "source_sha256": "e78df003aea8eb1efdc807e92a27b54308532a770c7047148fc7db6e3e9720ef",
+      "published_sha256": "96f52e7d78062e271898d8a7f1db3d494b0ef454a5a5b951f67ce9ff5df85948",
+      "substitutions": 5
+    },
+    {
+      "source": "stage1_frozen/s1_supplemental_stats.py",
+      "destination": "stage1_frozen/s1_supplemental_stats.py",
+      "source_sha256": "175aac27b36f09e67d666cc067bbff54ee7270491777ed93feaa518b5b453a42",
+      "published_sha256": "445a4fb6b82919f9fd96964429660090525fce459d521c25911b736aa6ad80ab",
+      "substitutions": 0
+    },
+    {
+      "source": "stage1_frozen/s1_audit.py",
+      "destination": "stage1_frozen/s1_audit.py",
+      "source_sha256": "93d6e912196c05a39b598dda6d79e56cae5e76066a00c3892a72f694e4970cf0",
+      "published_sha256": "91461ba6c875615197d446a0465924d68acda4872fe373deb39be2ea5849d9dc",
+      "substitutions": 3
+    },
+    {
+      "source": "stage1_frozen/s1_flow_pilot_check.py",
+      "destination": "stage1_frozen/s1_flow_pilot_check.py",
+      "source_sha256": "81c99e045ea4244cfb2b1e568e616aa6623d95f7616607eec88d70fc2557f3bc",
+      "published_sha256": "78f59a45c0fa24c2f93c7588d7082966ab5ea5a256615f1b41c9dbc35f02b236",
+      "substitutions": 0
+    },
+    {
+      "source": "stage1_frozen/s1_country.py",
+      "destination": "stage1_frozen/s1_country.py",
+      "source_sha256": "5950a62043c43d8af2168c03e18821f9e429f2c39c06443f3d9b9d7ef0e9ac15",
+      "published_sha256": "836d43bdebee2d52aabc42265b3c07d0ba2752864c448c209a595d75f494c486",
+      "substitutions": 2
+    },
+    {
+      "source": "stage1_frozen/s1_country_arms.py",
+      "destination": "stage1_frozen/s1_country_arms.py",
+      "source_sha256": "f2b040654588ff876a3e3596d39e87c75975fa2c3621d54e5fc5f75ca0a4b5c3",
+      "published_sha256": "3e13d1a6323b4a620ead7f787f8e8322c59daff821d4fedbf3d35310eb521f5c",
+      "substitutions": 0
+    },
+    {
+      "source": "restructure_experiments_frozen/engine.py",
+      "destination": "restructure_experiments/engine.py",
+      "source_sha256": "cd9be2e6b96bfde6c8ad584fa35dee4643c9ad912b0a7f5fe014e864e72fd375",
+      "published_sha256": "2d43dfd39e4d123aeba072d56776fcf34957819e14bbc14b809e60dca648948f",
+      "substitutions": 0
+    },
+    {
+      "source": "restructure_experiments_frozen/maps.py",
+      "destination": "restructure_experiments/maps.py",
+      "source_sha256": "383da5b90de5c888685ef4aeb269e1887a95f69f49b17970cab61f00ca2e8fc9",
+      "published_sha256": "0d3babef05019af1e16a122d8f34322c5e249adef2520fc43958cf0a62870b1a",
+      "substitutions": 0
+    },
+    {
+      "source": "restructure_experiments_frozen/area_windows.py",
+      "destination": "restructure_experiments/area_windows.py",
+      "source_sha256": "11fa340fe654e28b4607e39f918618d1a5c3f6a36813a32245423dbb7db20c36",
+      "published_sha256": "d903f9469b429d80f0997550da4e42b67cb2ce5342d4bc8f2ffb325760938525",
+      "substitutions": 0
+    },
+    {
+      "source": "restructure_experiments_frozen/country_pool.py",
+      "destination": "restructure_experiments/country_pool.py",
+      "source_sha256": "b08c0e5e3f6f4ea13d4a9ec5c31ce057ef7be3075a653cdacb790dcedac8c1fd",
+      "published_sha256": "1b32f2e6e366e411678b550ec96f5c787263c6367d088ce3ea5ac037d7b7c46e",
+      "substitutions": 0
+    },
+    {
+      "source": "restructure_experiments_frozen/neighbourhoods.py",
+      "destination": "restructure_experiments/neighbourhoods.py",
+      "source_sha256": "58fd309af2f020939af60658a61c780ea0e1ac0a786f7f43db9b242cd9402092",
+      "published_sha256": "dc7172b39d01f238533bf0f5f7f49869bcfccf3b68c5774d6116138e05479f74",
+      "substitutions": 0
+    },
+    {
+      "source": "restructure_experiments_frozen/limits.py",
+      "destination": "restructure_experiments/limits.py",
+      "source_sha256": "bbf014e09804620db0969c8acaf3dba2fccef838dd79c2f434d623220b7b1f4d",
+      "published_sha256": "63d7c179eeddc258a8857de84820232b00ffb38a9e7ce56ff73e096bb5dfdf2c",
+      "substitutions": 0
+    },
+    {
+      "source": "restructure_experiments_frozen/stage_inputs.py",
+      "destination": "restructure_experiments/stage_inputs.py",
+      "source_sha256": "90a4b75da88b99147208416e051a329fb30d3a9800ca6cc05bc6c98de3148a76",
+      "published_sha256": "9f82db1b8de4e8e3ac14c801bf925cd40c93d80fd39cf34929380028a70db0fc",
+      "substitutions": 1
+    },
+    {
+      "source": "restructure_experiments_frozen/select_windows.py",
+      "destination": "restructure_experiments/select_windows.py",
+      "source_sha256": "4d0bcea443189cd3956383158e060053b676020015e92cd3d0489dc3db4deabc",
+      "published_sha256": "8af1e1126e95067dded6f4dba51c1bfc5d1b7ba2225dbb1b043422404d3851c8",
+      "substitutions": 0
+    },
+    {
+      "source": "restructure_experiments_frozen/run_area_flow.py",
+      "destination": "restructure_experiments/run_area_flow.py",
+      "source_sha256": "b33d37b7077327d0e2bf78e7d6043258d94e0fb867e693e70b7acb8f3c8e2f67",
+      "published_sha256": "f7252302fce11cf381133646836ce643875377ff9a93bd70d130c78cfac8a512",
+      "substitutions": 0
+    },
+    {
+      "source": "restructure_experiments_frozen/validate_results.py",
+      "destination": "restructure_experiments/validate_results.py",
+      "source_sha256": "397e5a640fbb71c02afc3d06c0d736783ebe1a53daa9685eb9c7d99b623896cf",
+      "published_sha256": "7fb16ef3a26c4984c79d5cf1be89cfd5bc7a8b1e3e432a91a86f2091ba1bfec2",
+      "substitutions": 0
+    },
+    {
+      "source": "restructure_experiments_frozen/exp1_country_pairing/run_experiment1.py",
+      "destination": "restructure_experiments/exp1_country_pairing/run_experiment1.py",
+      "source_sha256": "bb861476492e30e0b93addedd2a18068c971845d12ef75ec43c1670b13c255d3",
+      "published_sha256": "a83f71e4a4b7e9ec7384e379145a442fef3f596564f46dd6fbbc0e4d533cc88d",
+      "substitutions": 9
+    },
+    {
+      "source": "restructure_experiments_frozen/exp1_country_pairing/limits_snapshot.py",
+      "destination": "restructure_experiments/exp1_country_pairing/limits_snapshot.py",
+      "source_sha256": "bbf014e09804620db0969c8acaf3dba2fccef838dd79c2f434d623220b7b1f4d",
+      "published_sha256": "dfd76558b07a2a680a4a2c31cc55ad53f3b3f7207dc1aff2ed3a98b0e3969307",
+      "substitutions": 0
+    },
+    {
+      "source": "restructure_experiments_frozen/exp1_country_pairing/figstyle.py",
+      "destination": "restructure_experiments/exp1_country_pairing/figstyle.py",
+      "source_sha256": "10ad8f661346f11ce0117a469ef2349e15e5208fe90019962b82e43839c35f77",
+      "published_sha256": "04211953f2909a0e58d9f0ed272435f382b3d9a85956401b5812d4085e6b61cb",
+      "substitutions": 0
+    },
+    {
+      "source": "restructure_experiments_frozen/exp3_area_capacity/area_flow.py",
+      "destination": "restructure_experiments/exp3_area_capacity/area_flow.py",
+      "source_sha256": "b009ca78a7ee34582d2a852e55aea7f93f5bf249506743b0393671432879a946",
+      "published_sha256": "baffcf8a7587b634183e2db9290acc6634c06dba2ec83aabc81a929db69fe508",
+      "substitutions": 0
+    }
+  ],
+  "failures": []
+}

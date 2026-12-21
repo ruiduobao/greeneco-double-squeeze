@@ -1,0 +1,27 @@
+{
+  "_comment": [
+    "Template for the external inputs of the analysis.",
+    "Copy this file to paths.json and edit the values for your machine.",
+    "Relative paths are resolved against the directory of this file.",
+    "Only the entries that a stage needs must be present; missing keys are",
+    "reported by name when a stage asks for them.",
+    "No raw data is shipped with this package and none of these paths are",
+    "expected to exist in a fresh checkout."
+  ],
+  "layer_c_data": "../inputs/C_raw/data",
+  "layer_b_data": "../inputs/B_results/data",
+  "workspace": "../inputs/work",
+  "product_dir": "../inputs/work/stage1_data/global/product",
+  "pa_new": "../inputs/work/stage1_data/global/pa_new/pa_new.tif",
+  "global_quantiles": "../inputs/work/05_summaries/global_quantiles.csv",
+  "wdpa_dir": "../inputs/wdpa",
+  "china_pa_zones": "../inputs/china_pa/全国自然保护地功能区_20201224.shp",
+  "nordic_slope_tile": "../inputs/work/01_inputs/tiles/I01_slope_repaired_nordic.tif",
+  "facility_footprints": "../inputs/work/stage1_data/global/STEP2_exposure_matrix_polygons.gpkg",
+  "facility_centroids": "../inputs/work/01_inputs/facilities/STEP2_exposure_matrix_centroids.gpkg",
+  "truth_dir": "../inputs/truth",
+  "repair_workspace": "../inputs/repair_workspace",
+  "restructure_root": "../inputs/restructure_root",
+  "project_root": "../inputs/project_root",
+  "aoh_copy": "../inputs/aoh_copy"
+}

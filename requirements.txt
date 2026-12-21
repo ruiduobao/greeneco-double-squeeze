@@ -1,0 +1,21 @@
+# Python 3.12. Aggregate reproduction, plotting, workbook and core tests.
+# Plotting reads an external display shapefile and a statistical geometry cache.
+# Those files are not Python packages and are not included in either archive.
+numpy>=1.26,<3
+scipy>=1.11,<2
+pandas>=2.0,<3
+matplotlib>=3.8,<4
+Pillow>=10
+openpyxl>=3.1,<4
+ortools>=9.9,<10
+pyproj>=3.6,<4
+pyarrow>=14
+PyYAML>=6,<7
+pytest>=7.4,<9
+PyMuPDF>=1.24
+psutil>=5.9
+threadpoolctl>=3
+geopandas>=1.0,<2
+pyogrio>=0.9,<1
+# Coverage simplification of shared boundaries requires GEOS 3.12 or later.
+shapely>=2.1,<3

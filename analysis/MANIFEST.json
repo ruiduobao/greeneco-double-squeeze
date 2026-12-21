@@ -1,0 +1,402 @@
+{
+  "root": ".",
+  "n_files": 79,
+  "total_bytes": 2343842,
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 136,
+      "sha256": "7d3f1bbe6bfec8f1342018343757025af6a2ab77d9767d2a608684f70e864ff2"
+    },
+    {
+      "path": "config/parameters.yaml",
+      "bytes": 3499,
+      "sha256": "743b096628c75e0b902b596192442b39752e31a0228f75ca28a944c68b7f54ae"
+    },
+    {
+      "path": "config/paths.example.json",
+      "bytes": 1421,
+      "sha256": "3dadc6090f26db79667490a6afae52fb24fe5cdfc24516acf0f9d7615291aef9"
+    },
+    {
+      "path": "data/reference/inputs/global_quantiles.csv",
+      "bytes": 374,
+      "sha256": "69fa88e8ceedd6eaad86cec4c96fc7b886056260eac6332379b77bf83e6f7ad2"
+    },
+    {
+      "path": "data/reference/inputs/iso_codes.csv",
+      "bytes": 4434,
+      "sha256": "cff2d85f7cb63690c0a4d7f9df00b86ce74a7bdddb70c22135b59a397f249d1d"
+    },
+    {
+      "path": "data/reference/README.md",
+      "bytes": 1975,
+      "sha256": "ac5bbbbf9bc0dab5d1d134a43f8ea387db32f1ad485b7e8643565e0a11727b65"
+    },
+    {
+      "path": "data/reference/results/country_results.csv",
+      "bytes": 905771,
+      "sha256": "949dc7d6e623568adf1b01343e525d983e2f23d061b0971db441baf76020ebff"
+    },
+    {
+      "path": "data/reference/results/relocation_elasticity.csv",
+      "bytes": 309660,
+      "sha256": "6b5c8aa811a0692086ea54b5dba72271ebd3dd71f65e5cc853d2209bf5be870d"
+    },
+    {
+      "path": "data/reference/results/table1_country.parquet",
+      "bytes": 403066,
+      "sha256": "bb423ecb8ea9a1bf39a120b6e2d07b47d73290260cd15bc0d30da90737a2866b"
+    },
+    {
+      "path": "data/reference/results/table1_global.csv",
+      "bytes": 9359,
+      "sha256": "dcdc71ae167e5662eae9e5ab7787c7bf2ed3bd1a020ae0932b9d6a18fb1634d0"
+    },
+    {
+      "path": "docs/DATA_INPUTS.md",
+      "bytes": 5670,
+      "sha256": "eb1bdd34a77fa200e22745b92d2e81f4f53bed7b5d0dcb1e7a09ef7f4a892ca1"
+    },
+    {
+      "path": "docs/METHODS.md",
+      "bytes": 8102,
+      "sha256": "852bc8884503d56b1552dbc332b68d2c25b74fdf65318f30cdb34424d75d4753"
+    },
+    {
+      "path": "docs/VERIFICATION.md",
+      "bytes": 3963,
+      "sha256": "6910df20959be4b99384520c59e122fd2a920cb90ba3d096d31bbfa25067dc14"
+    },
+    {
+      "path": "environment.yml",
+      "bytes": 315,
+      "sha256": "68fc284c03d94afb70942f52dedbb8b79097343cb3dbc0d2bdc3f417dad75df2"
+    },
+    {
+      "path": "LICENSE-NOTICE.txt",
+      "bytes": 1440,
+      "sha256": "f77009282b779b8e471d354261cd2f80661fab0640cd625aa621b0c69bb0c1cf"
+    },
+    {
+      "path": "pyproject.toml",
+      "bytes": 928,
+      "sha256": "a10c5db2be47994c538359fca346e4fff4aa9e656ccbc00833298b203c25518c"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3832,
+      "sha256": "cc62ab8706e456f5d9ccd8f343575b02e8cc965bb8f4efe3dd1327e6ab511b5b"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 404,
+      "sha256": "66259216443200107624fec3f587d555a558dd1730cf6b7a99130164974a8890"
+    },
+    {
+      "path": "scripts/check_environment.py",
+      "bytes": 2915,
+      "sha256": "cddacd64cf14390b7bcd4137ec63216322cb03880ca5aca503674062dc42c616"
+    },
+    {
+      "path": "scripts/example_minimal_flow.py",
+      "bytes": 6183,
+      "sha256": "2f8944209e264473d349e888fba09998f4599c40531ada30958640386db957cd"
+    },
+    {
+      "path": "scripts/PUBLISHED_SOURCES.json",
+      "bytes": 11692,
+      "sha256": "852c9aa8204e017974e19c9916f04c340c378a9b2c54ef802c2f593c687456b3"
+    },
+    {
+      "path": "scripts/recompute_global_summary.py",
+      "bytes": 5583,
+      "sha256": "e9eac46c9abd26f5937354dcadd50a36a93bb541bbad2cc484f3c029a190634b"
+    },
+    {
+      "path": "scripts/restructure_experiments/area_windows.py",
+      "bytes": 11723,
+      "sha256": "d903f9469b429d80f0997550da4e42b67cb2ce5342d4bc8f2ffb325760938525"
+    },
+    {
+      "path": "scripts/restructure_experiments/country_pool.py",
+      "bytes": 4581,
+      "sha256": "1b32f2e6e366e411678b550ec96f5c787263c6367d088ce3ea5ac037d7b7c46e"
+    },
+    {
+      "path": "scripts/restructure_experiments/engine.py",
+      "bytes": 9571,
+      "sha256": "2d43dfd39e4d123aeba072d56776fcf34957819e14bbc14b809e60dca648948f"
+    },
+    {
+      "path": "scripts/restructure_experiments/exp1_country_pairing/figstyle.py",
+      "bytes": 22975,
+      "sha256": "04211953f2909a0e58d9f0ed272435f382b3d9a85956401b5812d4085e6b61cb"
+    },
+    {
+      "path": "scripts/restructure_experiments/exp1_country_pairing/limits_snapshot.py",
+      "bytes": 6760,
+      "sha256": "dfd76558b07a2a680a4a2c31cc55ad53f3b3f7207dc1aff2ed3a98b0e3969307"
+    },
+    {
+      "path": "scripts/restructure_experiments/exp1_country_pairing/run_experiment1.py",
+      "bytes": 91856,
+      "sha256": "a83f71e4a4b7e9ec7384e379145a442fef3f596564f46dd6fbbc0e4d533cc88d"
+    },
+    {
+      "path": "scripts/restructure_experiments/exp3_area_capacity/area_flow.py",
+      "bytes": 94120,
+      "sha256": "baffcf8a7587b634183e2db9290acc6634c06dba2ec83aabc81a929db69fe508"
+    },
+    {
+      "path": "scripts/restructure_experiments/limits.py",
+      "bytes": 6751,
+      "sha256": "63d7c179eeddc258a8857de84820232b00ffb38a9e7ce56ff73e096bb5dfdf2c"
+    },
+    {
+      "path": "scripts/restructure_experiments/maps.py",
+      "bytes": 15088,
+      "sha256": "0d3babef05019af1e16a122d8f34322c5e249adef2520fc43958cf0a62870b1a"
+    },
+    {
+      "path": "scripts/restructure_experiments/neighbourhoods.py",
+      "bytes": 10820,
+      "sha256": "dc7172b39d01f238533bf0f5f7f49869bcfccf3b68c5774d6116138e05479f74"
+    },
+    {
+      "path": "scripts/restructure_experiments/run_area_flow.py",
+      "bytes": 2234,
+      "sha256": "f7252302fce11cf381133646836ce643875377ff9a93bd70d130c78cfac8a512"
+    },
+    {
+      "path": "scripts/restructure_experiments/select_windows.py",
+      "bytes": 5011,
+      "sha256": "8af1e1126e95067dded6f4dba51c1bfc5d1b7ba2225dbb1b043422404d3851c8"
+    },
+    {
+      "path": "scripts/restructure_experiments/stage_inputs.py",
+      "bytes": 4755,
+      "sha256": "9f82db1b8de4e8e3ac14c801bf925cd40c93d80fd39cf34929380028a70db0fc"
+    },
+    {
+      "path": "scripts/restructure_experiments/validate_results.py",
+      "bytes": 8040,
+      "sha256": "7fb16ef3a26c4984c79d5cf1be89cfd5bc7a8b1e3e432a91a86f2091ba1bfec2"
+    },
+    {
+      "path": "scripts/stage1_frozen/s1_assemble.py",
+      "bytes": 8832,
+      "sha256": "53eb97507cfba312be7fbb6d8f93de5ab980e54b3ffaad2ff95890ba2b4229d1"
+    },
+    {
+      "path": "scripts/stage1_frozen/s1_audit.py",
+      "bytes": 39805,
+      "sha256": "91461ba6c875615197d446a0465924d68acda4872fe373deb39be2ea5849d9dc"
+    },
+    {
+      "path": "scripts/stage1_frozen/s1_build_pa_new.py",
+      "bytes": 9675,
+      "sha256": "db48150f2cdaf4568314ee03a5a1629474ea057c78dc7e04a27bad3a7c2e49a5"
+    },
+    {
+      "path": "scripts/stage1_frozen/s1_core.py",
+      "bytes": 6618,
+      "sha256": "8f0c2bdd07561bbcbe8c94bf259d7fe71d07a0a9fc138d2577bc25931284e7ab"
+    },
+    {
+      "path": "scripts/stage1_frozen/s1_country.py",
+      "bytes": 5091,
+      "sha256": "836d43bdebee2d52aabc42265b3c07d0ba2752864c448c209a595d75f494c486"
+    },
+    {
+      "path": "scripts/stage1_frozen/s1_country_arms.py",
+      "bytes": 8995,
+      "sha256": "3e13d1a6323b4a620ead7f787f8e8322c59daff821d4fedbf3d35310eb521f5c"
+    },
+    {
+      "path": "scripts/stage1_frozen/s1_country_bbox.py",
+      "bytes": 3226,
+      "sha256": "f0cc2d5f115492cc1f6eee0e07cc1c4e2f3ea50e4d075c01f13e17851c3caa92"
+    },
+    {
+      "path": "scripts/stage1_frozen/s1_export_truth_and_caches.py",
+      "bytes": 23655,
+      "sha256": "96f52e7d78062e271898d8a7f1db3d494b0ef454a5a5b951f67ce9ff5df85948"
+    },
+    {
+      "path": "scripts/stage1_frozen/s1_flow.py",
+      "bytes": 9618,
+      "sha256": "d480c4d1e0f8c3118f6aea9866b390002479b7dbf64a81b4b57cd47a57219b02"
+    },
+    {
+      "path": "scripts/stage1_frozen/s1_flow_pilot_check.py",
+      "bytes": 4798,
+      "sha256": "78f59a45c0fa24c2f93c7588d7082966ab5ea5a256615f1b41c9dbc35f02b236"
+    },
+    {
+      "path": "scripts/stage1_frozen/s1_global_pass.py",
+      "bytes": 16684,
+      "sha256": "5b8d86f3001aca92a604c34dc94058f094a47e10a55bbccdccf487fe577b1adb"
+    },
+    {
+      "path": "scripts/stage1_frozen/s1_match_global.py",
+      "bytes": 15017,
+      "sha256": "c6d98b89773e4b1ffefb2714b5f741ced5db21b633d2387fdf686e743a9b90b7"
+    },
+    {
+      "path": "scripts/stage1_frozen/s1_nulls.py",
+      "bytes": 18009,
+      "sha256": "d529482bf7ac467cbf15abc6ed27295458f26cc07bf35d4feccbcd9b18f30e1d"
+    },
+    {
+      "path": "scripts/stage1_frozen/s1_selectivity_pass.py",
+      "bytes": 10632,
+      "sha256": "b431d89063b2d0853018b535c59adc87d644f9d004d60733408e685f2e8f79ee"
+    },
+    {
+      "path": "scripts/stage1_frozen/s1_selectivity_tests.py",
+      "bytes": 9449,
+      "sha256": "05f172fdd23f8be764e97acbce54f9b3197a93ae212a5618607f8df3dd041fe5"
+    },
+    {
+      "path": "scripts/stage1_frozen/s1_sources_global.py",
+      "bytes": 12406,
+      "sha256": "fa15714f045632ed229269f2e89004bedf1ce5c4ac5e4ee3325a2f91e66075aa"
+    },
+    {
+      "path": "scripts/stage1_frozen/s1_supplemental_stats.py",
+      "bytes": 21894,
+      "sha256": "445a4fb6b82919f9fd96964429660090525fce459d521c25911b736aa6ad80ab"
+    },
+    {
+      "path": "scripts/stage1_frozen/s1_table1_new.py",
+      "bytes": 7613,
+      "sha256": "40da5f4e8e9648c64c2eb5e8727be1c1e6927d9753d4d1fa2daa50eaac715643"
+    },
+    {
+      "path": "src/greeneco/__init__.py",
+      "bytes": 1325,
+      "sha256": "39464e214465d8dc9d05db77b27ba0e48abad06190b4465e5b64c453fa4db24e"
+    },
+    {
+      "path": "src/greeneco/candidates.py",
+      "bytes": 7195,
+      "sha256": "717cbc5cf98846e7d6a38804333e23034808a797e828573d59baafda00f0520c"
+    },
+    {
+      "path": "src/greeneco/capacity.py",
+      "bytes": 10389,
+      "sha256": "9adfb9e3ea4dffbb12ffb847c73697d5a92dc46e2a62bb0f37e3b249719bd27a"
+    },
+    {
+      "path": "src/greeneco/ecology.py",
+      "bytes": 7281,
+      "sha256": "ab5d4c3604d28e9b607a8851f0cdac8b23acae99e7438a50bd12b3aa3f7094a0"
+    },
+    {
+      "path": "src/greeneco/energy.py",
+      "bytes": 3487,
+      "sha256": "a06e15ba8f41b0e3dbda8c793059f721d20c3d7d3a525032a3ab0feb4c080145"
+    },
+    {
+      "path": "src/greeneco/flow.py",
+      "bytes": 11251,
+      "sha256": "cf57a80d55cfa5e377f4e16b52f73235e1cef0b2c5f65b9b54fa43303fe15b6b"
+    },
+    {
+      "path": "src/greeneco/geometry.py",
+      "bytes": 3185,
+      "sha256": "b943ebf4533d87f61f1aa33a63cd0e7cd4821a61325250a2cab3c8c02764a4ec"
+    },
+    {
+      "path": "src/greeneco/grid.py",
+      "bytes": 4110,
+      "sha256": "bbdd65c7d01b5321e527a261ffa1d2de097b6c38f9358b7006f7af975bba1374"
+    },
+    {
+      "path": "src/greeneco/nulls.py",
+      "bytes": 5256,
+      "sha256": "0c04985169d2d9cdffbb967b2749c7fa1692abde40cd2c0b286b14f16f9f0fee"
+    },
+    {
+      "path": "src/greeneco/parameters.py",
+      "bytes": 5303,
+      "sha256": "8d42843fd2030c7cdf1f8197bf4f13b6fd42cc7299719a9b0dd1a977c4e87ce4"
+    },
+    {
+      "path": "src/greeneco/paths.py",
+      "bytes": 2738,
+      "sha256": "cff521e4cf1c36aa152afd1da46bae169ee96dffb8933cc40dfa7beaa698e6bf"
+    },
+    {
+      "path": "src/greeneco/summarize.py",
+      "bytes": 6346,
+      "sha256": "ee641d301db88484acae9e9a76f49c494dd9a748232d01b01d28b091f06a5f82"
+    },
+    {
+      "path": "tests/conftest.py",
+      "bytes": 1102,
+      "sha256": "02efbfbc343e45bbe980952ee3a92c0f366495f906fb0c19f21abf7d52f95a37"
+    },
+    {
+      "path": "tests/test_capacity.py",
+      "bytes": 5034,
+      "sha256": "0830d837012541ed11570b89dd19d8ba1867ebf415cddf2898c35fc5b7eb9041"
+    },
+    {
+      "path": "tests/test_deharden.py",
+      "bytes": 4637,
+      "sha256": "a54dc2258b1c1b94e7709dfb033a5f0ba698807849ce342c71dc74ea1becd719"
+    },
+    {
+      "path": "tests/test_ecology.py",
+      "bytes": 5122,
+      "sha256": "c3310379b14ce3a90dcdb01e74fd5d84b4b38057f97a1830ee6f003cda38d09d"
+    },
+    {
+      "path": "tests/test_energy.py",
+      "bytes": 3226,
+      "sha256": "4c54c645aab4429101b5eb1c3e2d6141b9b249ec0bac128d30f9be5cda896a57"
+    },
+    {
+      "path": "tests/test_flow.py",
+      "bytes": 5359,
+      "sha256": "b4a07f083f26ee3eb799fa3c4a8643113add3dd93c83edc4598db7480b2cb9f1"
+    },
+    {
+      "path": "tests/test_geometry.py",
+      "bytes": 5232,
+      "sha256": "fbc122c361fdc40affc04ca265384a31b86ffbdba3997a37790b4b78e81ce6b0"
+    },
+    {
+      "path": "tests/test_parameters.py",
+      "bytes": 3370,
+      "sha256": "2bad0c40c5fd5a9a99e39e73403a3172898480dea712b92878b1134713db093a"
+    },
+    {
+      "path": "tests/test_paths.py",
+      "bytes": 1281,
+      "sha256": "951b781006367d92750d7e63b1fd05c18706472f4ed2ec2e24c3c52a17c7ff69"
+    },
+    {
+      "path": "tests/test_summarize.py",
+      "bytes": 3113,
+      "sha256": "3be09b486014c69b3570a7bf457c70f88002d123177ffe88768a065058749cda"
+    },
+    {
+      "path": "tools/build_publishable_sources.py",
+      "bytes": 7455,
+      "sha256": "b0e8751766931cfbc90cfd1a26184f18918c6ccbbe4b7dbdef6a4ff4dd5157c9"
+    },
+    {
+      "path": "tools/deharden.py",
+      "bytes": 12165,
+      "sha256": "6bd25b4158f07d0b167d461046da13b3203c12f7d24d811d876aa83a18de776b"
+    },
+    {
+      "path": "tools/make_manifest.py",
+      "bytes": 1856,
+      "sha256": "ec3d3ee3eb39086e230619e28ba5abbdb2cb8eb87df197cd10bdc755874b42bd"
+    }
+  ]
+}
